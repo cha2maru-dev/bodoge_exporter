@@ -1,0 +1,29 @@
+{
+  "name": "bgc2-chrome-extension",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "generate-icons": "convert -background none assets/icon.svg -resize 16x16 public/icon16.png && convert -background none assets/icon.svg -resize 32x32 public/icon32.png && convert -background none assets/icon.svg -resize 48x48 public/icon48.png && convert -background none assets/icon.svg -resize 128x128 public/icon128.png",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.23",
+    "@types/chrome": "^0.0.263",
+    "@types/jsdom": "^27.0.0",
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
+    "@vitejs/plugin-react": "^4.2.1",
+    "jsdom": "^27.4.0",
+    "typescript": "^5.2.2",
+    "vite": "^5.2.0",
+    "vitest": "^4.0.16"
+  }
+}
